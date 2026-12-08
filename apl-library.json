@@ -1,0 +1,20 @@
+{
+  "name": "featheros",
+  "package": "featheros",
+  "version": "1.0.0",
+  "title": "مكتبة featheros — مكتبة feather للغة APL للغة APL",
+  "description": "مكتبة feather للغة APL. كلمات عربية للغة APL تلف حزمة feather.",
+  "entry": "featheros_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "featheros"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "featheros"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-featheros"
+}
